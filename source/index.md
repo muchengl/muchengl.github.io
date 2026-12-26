@@ -36,22 +36,6 @@ date: 2022-11-16 13:35:10
 
 ---
 
-<h1>What I Believe In</h1>
-
-<p>I'm fascinated by a fundamental question in computer science: <strong>How can we make complex systems simple to use, yet powerful enough to build almost anything?</strong></p>
-
-<p>My first encounter with this idea came from my high school Olympiad in Informatics (OI) coach, Mr. Liu, who built an online judge for us. I was fascinated by the simplicity of its interface and the elegance of its workflow:</p>
-
-<p align="center"><strong>Problem → Human Brain → Code → Score</strong></p>
-
-<p>Behind those four steps was an entire system of compilation, execution, resource management, and evaluation. Yet as a student, all I had to think about was solving the problem.</p>
-
-<p>Years later, I found the same beauty in search engines, Apache Spark, AWS Lambda, and, more recently, AI agents. Each offers a powerful abstraction that allows people to accomplish something sophisticated without having to understand every layer underneath.</p>
-
-<p>Perhaps this fascination started even earlier, with LEGO bricks and Minecraft. Both taught me that a small set of simple, composable building blocks can give rise to extraordinary complexity.</p>
-
-<p><strong>That's the kind of system I aspire to build.</strong></p>
-
 <h1>Resume</h1>
 
 <h2>Education</h2>
@@ -153,3 +137,21 @@ date: 2022-11-16 13:35:10
     <li>Photography 📷</li>
     <li>Cycling & Hiking 🥾</li>
 </ul> -->
+
+---
+
+<h1>What I Believe In</h1>
+
+<p>I'm fascinated by a fundamental question in computer science: <strong>How can we make complex systems simple to use, yet powerful enough to build almost anything?</strong></p>
+
+<p>My first encounter with this idea came from my high school Olympiad in Informatics (OI) coach, Mr. Liu, who built an online judge for us. I was fascinated by the simplicity of its interface and the elegance of its workflow:</p>
+
+<p align="center"><strong>Problem → Human Brain → Code → Score</strong></p>
+
+<p>Behind those four steps was an entire system of compilation, execution, resource management, and evaluation. Yet as a student, all I had to think about was solving the problem.</p>
+
+<p>Years later, I found the same beauty in search engines, Apache Spark, AWS Lambda, and, more recently, AI agents. Each offers a powerful abstraction that allows people to accomplish something sophisticated without having to understand every layer underneath.</p>
+
+<p>Perhaps this fascination started even earlier, with LEGO bricks and Minecraft. Both taught me that a small set of simple, composable building blocks can give rise to extraordinary complexity.</p>
+
+<p><strong>That's the kind of system I aspire to build.</strong></p>
