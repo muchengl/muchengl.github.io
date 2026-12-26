@@ -32,7 +32,8 @@ date: 2022-11-16 13:35:10
 <p>
     <!-- Hello! I am Hanzhong Liu, a failed computer science enthusiast😭. My research interests include distributed system, LLM agents and Μεταφυσικά. -->
      <!-- Hello! I am Hanzhong Liu, a failed computer science enthusiast😭. My research interests include distributed system, LLM agents and Μεταφυσικά. -->
-     Hello! I am Hanzhong Liu. Currently, I work on the Traffic Infrastructure team at LinkedIn 💻. My research interests include distributed system, LLM agents and Μεταφυσικά. 
+    Hello! I am Hanzhong Liu. I work on LinkedIn’s Traffic Infrastructure team, where I build gateways that route incoming requests to the right services 💻.
+    My research interests include distributed systems, LLM agents and Μεταφυσικά.
     In my free time, I enjoy coding, spending time with cats 🐱, photography 📷, and outdoor activities like cycling and hiking 🥾.
 </p>
 
@@ -71,9 +72,15 @@ Even earlier, I enjoyed playing with LEGO bricks and Minecraft, and I believe co
 <div>
     <strong>LinkedIn</strong>
     <span style="float: right;">Bellevue, US</span><br>
-    Software Engineer, Systems Infrastructure
-    <span style="float: right;">From 2025.07</span><br>
-    <span style="float: right;"></span>
+    <div style="display: flow-root;">
+        Software Engineer, Systems Infrastructure
+        <span style="float: right;">From 2025.07</span>
+    </div>
+    <ul>
+        <li>Build and maintain LinkedIn’s edge proxy fleet (Envoy, HAProxy, and Apache Traffic Server), which supports 10 million QPS.</li>
+        <li>Led the development of an AI-driven platform for routing validation and automated remediation using production traffic replay and mirroring.</li>
+        <li>Led development of a compiler that translates one set of routing rules into configurations for multiple gateways.</li>
+    </ul>
     Software Engineer Intern – LiX Team
     <span style="float: right;">2024.05 - 2024.08</span><br><br>
 </div>
@@ -86,8 +93,15 @@ Even earlier, I enjoyed playing with LEGO bricks and Minecraft, and I believe co
 <div>
     <strong>ByteDance</strong>
     <span style="float: right;">2023.04 - 2023.08</span><br>
-    Software Engineer Intern – Video Cloud Infrastructure
-    <span style="float: right;">Beijing, CN</span><br><br>
+    <div style="display: flow-root;">
+        Software Engineer Intern – GPU Cluster Management &amp; Scheduling
+        <span style="float: right;">Beijing, CN</span>
+    </div>
+    <ul>
+        <li>Worked on a scheduler that allocates resources across hyperscale GPU clusters.</li>
+        <li>Designed a workload replay tool and a simulator to compare scheduling decisions across policies using production traces.</li>
+        <li>Built a safeguard that blocks anomalous resource updates to prevent cascading scheduling failures.</li>
+    </ul>
 </div>
 
 <div>
