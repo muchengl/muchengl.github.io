@@ -28,27 +28,29 @@ date: 2022-11-16 13:35:10
 </div>
 
 <div align="center">
-  <!-- Self-introduction Area -->
-<p>
-    <!-- Hello! I am Hanzhong Liu, a failed computer science enthusiast😭. My research interests include distributed system, LLM agents and Μεταφυσικά. -->
-     <!-- Hello! I am Hanzhong Liu, a failed computer science enthusiast😭. My research interests include distributed system, LLM agents and Μεταφυσικά. -->
-    Hello! I am Hanzhong Liu. I work on LinkedIn’s Traffic Infrastructure team, where I build gateways that route incoming requests to the right services 💻.
-    My research interests include distributed systems, LLM agents and Μεταφυσικά.
-    In my free time, I enjoy coding, spending time with cats 🐱, photography 📷, and outdoor activities like cycling and hiking 🥾.
-</p>
+  <p><strong>Hello! I'm Hanzhong Liu 👋</strong></p>
+  <p>I'm a Software Engineer on LinkedIn’s Traffic Infrastructure team, working on large-scale traffic management, distributed gateways, and AI-driven infrastructure.</p>
+  <p>My research interests lie in distributed systems, LLM agents, and Μεταφυσικά.</p>
+  <p>Outside of work, I enjoy coding, spending time with cats 🐱, photography 📷, cycling 🚴, and hiking 🥾.</p>
+</div>
 
 ---
 
-<p>
-My research vision is to develop various "platforms" that encapsulate complex functionalities behind elegant and user-friendly interfaces, making them accessible to users worldwide. 
+<h1>What I Believe In</h1>
 
-This interest was inspired by my high school OI (Olympiad in Informatics) coach, Mr. Liu, who designed a highly intuitive online judge (OJ) system for us during my OI journey. I particularly admired this system for its clear pipeline: "question" → "human brain" → "code" → "score." This was my first encounter with the concept of a "platform." 
+<p>I'm fascinated by a fundamental question in computer science: <strong>How can we make complex systems simple to use, yet powerful enough to build almost anything?</strong></p>
 
-I consider search engines, big data frameworks such as Spark, cloud computing systems like AWS Lambda, and AI agents as examples of the "platforms" that I deeply admire.
+<p>My first encounter with this idea came from my high school Olympiad in Informatics (OI) coach, Mr. Liu, who built an online judge for us. I was fascinated by the simplicity of its interface and the elegance of its workflow:</p>
 
-Even earlier, I enjoyed playing with LEGO bricks and Minecraft, and I believe computer systems share many similarities with LEGO|Minecraft at an abstract level—both involve building complex structures from simpler, modular components.
-<p>
-</div>
+<p align="center"><strong>Problem → Human Brain → Code → Score</strong></p>
+
+<p>Behind those four steps was an entire system of compilation, execution, resource management, and evaluation. Yet as a student, all I had to think about was solving the problem.</p>
+
+<p>Years later, I found the same beauty in search engines, Apache Spark, AWS Lambda, and, more recently, AI agents. Each offers a powerful abstraction that allows people to accomplish something sophisticated without having to understand every layer underneath.</p>
+
+<p>Perhaps this fascination started even earlier, with LEGO bricks and Minecraft. Both taught me that a small set of simple, composable building blocks can give rise to extraordinary complexity.</p>
+
+<p><strong>That's the kind of system I aspire to build.</strong></p>
 
 <h1>Resume</h1>
 
